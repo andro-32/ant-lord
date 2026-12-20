@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://dofkoae0d34tt"]
 
+[ext_resource type="Script" uid="uid://4reowxyjgcfv" path="res://ant.gd" id="1_8uh7m"]
+[ext_resource type="Script" uid="uid://buxfmmvxqo3vw" path="res://ant_controller.gd" id="1_37kl0"]
+
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mf4mk"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -40,13 +43,17 @@ transform = Transform3D(0.002415015, 0.6521003, -0.7581289, 0, 0.7581311, 0.6521
 transform = Transform3D(46.87677, 0, 0, 0, 1, 0, 0, 0, 40.15862, 0, 0, 0)
 mesh = SubResource("PlaneMesh_3j7fq")
 
-[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=458127517]
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=458127517 groups=["ant"]]
 transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 0.07362756, -1.4164975)
 collision_layer = 3
 collision_mask = 3
+script = ExtResource("1_8uh7m")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=1924843831]
 mesh = SubResource("CapsuleMesh_asvxk")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1812095862]
 shape = SubResource("CapsuleShape3D_sesvd")
+
+[node name="Node" type="Node" parent="." unique_id=1421568676]
+script = ExtResource("1_37kl0")
