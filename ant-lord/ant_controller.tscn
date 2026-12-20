@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://t2p8vajclgje"]
+
+[ext_resource type="Script" uid="uid://buxfmmvxqo3vw" path="res://ant_controller.gd" id="1_s3w4f"]
+
+[node name="AntController" type="Node" unique_id=1339577537]
+script = ExtResource("1_s3w4f")

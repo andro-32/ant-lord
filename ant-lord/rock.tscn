@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cock8x6xgd1wq"]
+
+[ext_resource type="Script" uid="uid://bbf71jgsq6baa" path="res://rock.gd" id="1_68h2w"]
+[ext_resource type="Texture2D" uid="uid://dx2op5lcrr8rq" path="res://icon.svg" id="1_o0qsl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3j7fq"]
+size = Vector3(0.33618164, 0.32250977, 0.28344727)
+
+[node name="Rock" type="CharacterBody3D" unique_id=1004013251]
+script = ExtResource("1_68h2w")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=574127064]
+transform = Transform3D(0.0028333156, 0, 0.23998328, 0, 0.24, 0, -0.23998328, 0, 0.0028333156, 0, 0.27265877, 0)
+modulate = Color(0.32544088, 0.3254409, 0.32544088, 1)
+billboard = 1
+texture = ExtResource("1_o0qsl")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2023052190]
+transform = Transform3D(0.011805482, 0, 0.9999303, 0, 1, 0, -0.9999303, 0, 0.011805482, 0, 0.2842102, 0)
+shape = SubResource("BoxShape3D_3j7fq")
