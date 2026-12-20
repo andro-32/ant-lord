@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://dofkoae0d34tt"]
 
-[ext_resource type="Script" uid="uid://4reowxyjgcfv" path="res://ant.gd" id="1_8uh7m"]
-[ext_resource type="Script" uid="uid://buxfmmvxqo3vw" path="res://ant_controller.gd" id="1_37kl0"]
+[ext_resource type="PackedScene" uid="uid://dwtd83jolyksx" path="res://ant.tscn" id="1_8uh7m"]
+[ext_resource type="PackedScene" uid="uid://t2p8vajclgje" path="res://ant_controller.tscn" id="2_6uqi0"]
+[ext_resource type="Texture2D" uid="uid://dx2op5lcrr8rq" path="res://icon.svg" id="2_ppyta"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mf4mk"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -23,9 +24,8 @@ albedo_color = Color(0.42041376, 0.23053882, 0.056366265, 1)
 [sub_resource type="PlaneMesh" id="PlaneMesh_3j7fq"]
 material = SubResource("StandardMaterial3D_sesvd")
 
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_asvxk"]
-
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_sesvd"]
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_8uh7m"]
+data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
 
 [node name="Node3D" type="Node3D" unique_id=1389019814]
 
@@ -37,23 +37,72 @@ shadow_enabled = true
 environment = SubResource("Environment_8uh7m")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=964522873]
-transform = Transform3D(0.002415015, 0.6521003, -0.7581289, 0, 0.7581311, 0.65210223, 0.9999971, -0.0015748366, 0.0018308979, -2.2474911, 1.783576, 0.0046271426)
+transform = Transform3D(0.002406318, 0.7140335, -0.7001073, -0.00020476768, 0.7001096, 0.7140352, 0.999997, -0.0015748364, 0.0018308975, -2.3496966, 4.071617, -1.4665319)
+fov = 49.999054
 
 [node name="floor" type="MeshInstance3D" parent="." unique_id=618105839]
 transform = Transform3D(46.87677, 0, 0, 0, 1, 0, 0, 0, 40.15862, 0, 0, 0)
 mesh = SubResource("PlaneMesh_3j7fq")
 
-[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=458127517 groups=["ant"]]
+[node name="StaticBody3D" type="StaticBody3D" parent="floor" unique_id=1255678755]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor/StaticBody3D" unique_id=1740587816]
+shape = SubResource("ConcavePolygonShape3D_8uh7m")
+
+[node name="AntController" parent="." unique_id=1339577537 instance=ExtResource("2_6uqi0")]
+
+[node name="Node3D" type="Node3D" parent="AntController" unique_id=1572158446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02093196, 0.026684701, 1.1091647)
+
+[node name="Sprite3D" type="Sprite3D" parent="AntController/Node3D" unique_id=843673594]
+transform = Transform3D(0.24, 0, 0, 0, 0.24, 0, 0, 0, 0.24, 0, 0.27265877, 0)
+billboard = 1
+texture = ExtResource("2_ppyta")
+
+[node name="Ants" type="Node3D" parent="." unique_id=30906952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0027422607, 0)
+
+[node name="ant" parent="Ants" unique_id=1208144309 instance=ExtResource("1_8uh7m")]
 transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 0.07362756, -1.4164975)
-collision_layer = 3
-collision_mask = 3
-script = ExtResource("1_8uh7m")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=1924843831]
-mesh = SubResource("CapsuleMesh_asvxk")
+[node name="ant2" parent="Ants" unique_id=2123263622 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6574265, 0.07362756, -1.4164975)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1812095862]
-shape = SubResource("CapsuleShape3D_sesvd")
+[node name="ant3" parent="Ants" unique_id=778198922 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.368747, 0.07362756, -1.4164975)
 
-[node name="Node" type="Node" parent="." unique_id=1421568676]
-script = ExtResource("1_37kl0")
+[node name="ant4" parent="Ants" unique_id=782060358 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 0.07362756, -1.913701)
+
+[node name="ant5" parent="Ants" unique_id=766207427 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6574265, 0.07362756, -1.913701)
+
+[node name="ant6" parent="Ants" unique_id=2065056919 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.368747, 0.07362756, -1.913701)
+
+[node name="ant7" parent="Ants" unique_id=528013489 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 0.07362756, -2.5654397)
+
+[node name="ant8" parent="Ants" unique_id=774069528 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6574265, 0.07362756, -2.5654397)
+
+[node name="ant9" parent="Ants" unique_id=122972200 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.368747, 0.07362756, -2.5654397)
+
+[node name="ant10" parent="Ants" unique_id=1868342018 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 0.07362756, -3.0595777)
+
+[node name="ant11" parent="Ants" unique_id=183971041 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6574265, 0.07362756, -3.0595777)
+
+[node name="ant12" parent="Ants" unique_id=733617303 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.368747, 0.07362756, -3.0595777)
+
+[node name="ant13" parent="Ants" unique_id=1193191738 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 0.07362756, -3.5940576)
+
+[node name="ant14" parent="Ants" unique_id=490133703 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6574265, 0.07362756, -3.5940576)
+
+[node name="ant15" parent="Ants" unique_id=2128226228 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.368747, 0.07362756, -3.5940576)
