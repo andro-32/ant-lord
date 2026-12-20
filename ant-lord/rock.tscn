@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cock8x6xgd1wq"]
 
-[ext_resource type="Script" uid="uid://bbf71jgsq6baa" path="res://rock.gd" id="1_68h2w"]
+[ext_resource type="Script" uid="uid://bbf71jgsq6baa" path="res://pickups.gd" id="1_68h2w"]
 [ext_resource type="Texture2D" uid="uid://dx2op5lcrr8rq" path="res://icon.svg" id="1_o0qsl"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_3j7fq"]
