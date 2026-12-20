@@ -60,7 +60,7 @@ billboard = 1
 texture = ExtResource("2_ppyta")
 
 [node name="Ants" type="Node3D" parent="." unique_id=30906952]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0027422607, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0027422607, 2.8437777)
 
 [node name="ant" parent="Ants" unique_id=1208144309 instance=ExtResource("1_8uh7m")]
 transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 0.07362756, -1.4164975)
@@ -106,3 +106,498 @@ transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6574265, 0.0736
 
 [node name="ant15" parent="Ants" unique_id=2128226228 instance=ExtResource("1_8uh7m")]
 transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.368747, 0.07362756, -3.5940576)
+
+[node name="ant16" parent="Ants" unique_id=1351148151 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7667923, 0.07362756, -1.4164975)
+
+[node name="ant17" parent="Ants" unique_id=505945415 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.4242187, 0.07362756, -1.4164975)
+
+[node name="ant18" parent="Ants" unique_id=362756918 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.1355393, 0.07362756, -1.4164975)
+
+[node name="ant19" parent="Ants" unique_id=72815243 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7667923, 0.07362756, -1.913701)
+
+[node name="ant20" parent="Ants" unique_id=1244201981 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.4242187, 0.07362756, -1.913701)
+
+[node name="ant21" parent="Ants" unique_id=556265487 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.1355393, 0.07362756, -1.913701)
+
+[node name="ant22" parent="Ants" unique_id=1070327164 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7667923, 0.07362756, -2.5654397)
+
+[node name="ant23" parent="Ants" unique_id=507403776 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.4242187, 0.07362756, -2.5654397)
+
+[node name="ant24" parent="Ants" unique_id=422433358 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.1355393, 0.07362756, -2.5654397)
+
+[node name="ant25" parent="Ants" unique_id=221046235 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7667923, 0.07362756, -3.0595777)
+
+[node name="ant26" parent="Ants" unique_id=460448204 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.4242187, 0.07362756, -3.0595777)
+
+[node name="ant27" parent="Ants" unique_id=1437692115 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.1355393, 0.07362756, -3.0595777)
+
+[node name="ant28" parent="Ants" unique_id=713532517 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7667923, 0.07362756, -3.5940576)
+
+[node name="ant29" parent="Ants" unique_id=991587884 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.4242187, 0.07362756, -3.5940576)
+
+[node name="ant30" parent="Ants" unique_id=1677815445 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.1355393, 0.07362756, -3.5940576)
+
+[node name="ant31" parent="Ants" unique_id=2098438861 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.562593, 0.07362756, -1.4164975)
+
+[node name="ant32" parent="Ants" unique_id=1603743774 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.2200193, 0.07362756, -1.4164975)
+
+[node name="ant33" parent="Ants" unique_id=613267585 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.93134, 0.07362756, -1.4164975)
+
+[node name="ant34" parent="Ants" unique_id=416181166 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.562593, 0.07362756, -1.913701)
+
+[node name="ant35" parent="Ants" unique_id=818189065 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.2200193, 0.07362756, -1.913701)
+
+[node name="ant36" parent="Ants" unique_id=490213867 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.93134, 0.07362756, -1.913701)
+
+[node name="ant37" parent="Ants" unique_id=1602449111 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.562593, 0.07362756, -2.5654397)
+
+[node name="ant38" parent="Ants" unique_id=1519110289 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.2200193, 0.07362756, -2.5654397)
+
+[node name="ant39" parent="Ants" unique_id=46862435 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.93134, 0.07362756, -2.5654397)
+
+[node name="ant40" parent="Ants" unique_id=1093116492 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.562593, 0.07362756, -3.0595777)
+
+[node name="ant41" parent="Ants" unique_id=1281325494 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.2200193, 0.07362756, -3.0595777)
+
+[node name="ant42" parent="Ants" unique_id=1976412840 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.93134, 0.07362756, -3.0595777)
+
+[node name="ant43" parent="Ants" unique_id=444404781 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.562593, 0.07362756, -3.5940576)
+
+[node name="ant44" parent="Ants" unique_id=1801312351 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.2200193, 0.07362756, -3.5940576)
+
+[node name="ant45" parent="Ants" unique_id=413057520 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.93134, 0.07362756, -3.5940576)
+
+[node name="ant46" parent="Ants" unique_id=34661575 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.3293853, 0.07362756, -1.4164975)
+
+[node name="ant47" parent="Ants" unique_id=605055832 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.9868116, 0.07362756, -1.4164975)
+
+[node name="ant48" parent="Ants" unique_id=1004839856 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6981325, 0.07362756, -1.4164975)
+
+[node name="ant49" parent="Ants" unique_id=1098883163 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.3293853, 0.07362756, -1.913701)
+
+[node name="ant50" parent="Ants" unique_id=1049204451 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.9868116, 0.07362756, -1.913701)
+
+[node name="ant51" parent="Ants" unique_id=705737231 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6981325, 0.07362756, -1.913701)
+
+[node name="ant52" parent="Ants" unique_id=1109414084 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.3293853, 0.07362756, -2.5654397)
+
+[node name="ant53" parent="Ants" unique_id=838854287 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.9868116, 0.07362756, -2.5654397)
+
+[node name="ant54" parent="Ants" unique_id=867116100 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6981325, 0.07362756, -2.5654397)
+
+[node name="ant55" parent="Ants" unique_id=2009551140 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.3293853, 0.07362756, -3.0595777)
+
+[node name="ant56" parent="Ants" unique_id=81459507 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.9868116, 0.07362756, -3.0595777)
+
+[node name="ant57" parent="Ants" unique_id=1416319668 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6981325, 0.07362756, -3.0595777)
+
+[node name="ant58" parent="Ants" unique_id=1251575680 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.3293853, 0.07362756, -3.5940576)
+
+[node name="ant59" parent="Ants" unique_id=1743605935 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.9868116, 0.07362756, -3.5940576)
+
+[node name="ant60" parent="Ants" unique_id=604658093 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6981325, 0.07362756, -3.5940576)
+
+[node name="ant61" parent="Ants" unique_id=1803163837 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.562593, 0.07362756, -4.1654196)
+
+[node name="ant62" parent="Ants" unique_id=1403357052 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.2200193, 0.07362756, -4.1654196)
+
+[node name="ant63" parent="Ants" unique_id=1178000351 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.93134, 0.07362756, -4.1654196)
+
+[node name="ant64" parent="Ants" unique_id=852847543 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.562593, 0.07362756, -4.6626234)
+
+[node name="ant65" parent="Ants" unique_id=1592582870 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.2200193, 0.07362756, -4.6626234)
+
+[node name="ant66" parent="Ants" unique_id=665037039 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.93134, 0.07362756, -4.6626234)
+
+[node name="ant67" parent="Ants" unique_id=1996015156 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.562593, 0.07362756, -5.314362)
+
+[node name="ant68" parent="Ants" unique_id=1214918913 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.2200193, 0.07362756, -5.314362)
+
+[node name="ant69" parent="Ants" unique_id=1714748804 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.93134, 0.07362756, -5.314362)
+
+[node name="ant70" parent="Ants" unique_id=1489432791 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.562593, 0.07362756, -5.8085003)
+
+[node name="ant71" parent="Ants" unique_id=883283660 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.2200193, 0.07362756, -5.8085003)
+
+[node name="ant72" parent="Ants" unique_id=631280748 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.93134, 0.07362756, -5.8085003)
+
+[node name="ant73" parent="Ants" unique_id=1211145654 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.562593, 0.07362756, -6.34298)
+
+[node name="ant74" parent="Ants" unique_id=1444581891 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.2200193, 0.07362756, -6.34298)
+
+[node name="ant75" parent="Ants" unique_id=1978248195 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.93134, 0.07362756, -6.34298)
+
+[node name="ant76" parent="Ants" unique_id=150236050 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.3293853, 0.07362756, -4.1654196)
+
+[node name="ant77" parent="Ants" unique_id=953988976 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.9868116, 0.07362756, -4.1654196)
+
+[node name="ant78" parent="Ants" unique_id=347627742 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6981325, 0.07362756, -4.1654196)
+
+[node name="ant79" parent="Ants" unique_id=143434258 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.3293853, 0.07362756, -4.6626234)
+
+[node name="ant80" parent="Ants" unique_id=655726897 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.9868116, 0.07362756, -4.6626234)
+
+[node name="ant81" parent="Ants" unique_id=1528715851 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6981325, 0.07362756, -4.6626234)
+
+[node name="ant82" parent="Ants" unique_id=1743219136 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.3293853, 0.07362756, -5.314362)
+
+[node name="ant83" parent="Ants" unique_id=1700517652 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.9868116, 0.07362756, -5.314362)
+
+[node name="ant84" parent="Ants" unique_id=1967481886 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6981325, 0.07362756, -5.314362)
+
+[node name="ant85" parent="Ants" unique_id=1180730919 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.3293853, 0.07362756, -5.8085003)
+
+[node name="ant86" parent="Ants" unique_id=37162467 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.9868116, 0.07362756, -5.8085003)
+
+[node name="ant87" parent="Ants" unique_id=425599556 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6981325, 0.07362756, -5.8085003)
+
+[node name="ant88" parent="Ants" unique_id=889036629 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.3293853, 0.07362756, -6.34298)
+
+[node name="ant89" parent="Ants" unique_id=1440328705 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.9868116, 0.07362756, -6.34298)
+
+[node name="ant90" parent="Ants" unique_id=1976804977 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6981325, 0.07362756, -6.34298)
+
+[node name="ant91" parent="Ants" unique_id=36909840 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.012409449, 0.07362756, -4.1654196)
+
+[node name="ant92" parent="Ants" unique_id=1800546137 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6698358, 0.07362756, -4.1654196)
+
+[node name="ant93" parent="Ants" unique_id=133671229 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.3811567, 0.07362756, -4.1654196)
+
+[node name="ant94" parent="Ants" unique_id=1640964430 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.012409449, 0.07362756, -4.6626234)
+
+[node name="ant95" parent="Ants" unique_id=500461417 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6698358, 0.07362756, -4.6626234)
+
+[node name="ant96" parent="Ants" unique_id=1572353140 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.3811567, 0.07362756, -4.6626234)
+
+[node name="ant97" parent="Ants" unique_id=1851695294 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.012409449, 0.07362756, -5.314362)
+
+[node name="ant98" parent="Ants" unique_id=506691834 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6698358, 0.07362756, -5.314362)
+
+[node name="ant99" parent="Ants" unique_id=607743815 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.3811567, 0.07362756, -5.314362)
+
+[node name="ant100" parent="Ants" unique_id=639079346 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.012409449, 0.07362756, -5.8085003)
+
+[node name="ant101" parent="Ants" unique_id=169492550 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6698358, 0.07362756, -5.8085003)
+
+[node name="ant102" parent="Ants" unique_id=924305606 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.3811567, 0.07362756, -5.8085003)
+
+[node name="ant103" parent="Ants" unique_id=1788293767 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.012409449, 0.07362756, -6.34298)
+
+[node name="ant104" parent="Ants" unique_id=1086872860 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6698358, 0.07362756, -6.34298)
+
+[node name="ant105" parent="Ants" unique_id=823978796 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.3811567, 0.07362756, -6.34298)
+
+[node name="ant106" parent="Ants" unique_id=424457369 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7792017, 0.07362756, -4.1654196)
+
+[node name="ant107" parent="Ants" unique_id=1441972887 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.436628, 0.07362756, -4.1654196)
+
+[node name="ant108" parent="Ants" unique_id=207324093 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.147949, 0.07362756, -4.1654196)
+
+[node name="ant109" parent="Ants" unique_id=1930484033 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7792017, 0.07362756, -4.6626234)
+
+[node name="ant110" parent="Ants" unique_id=1173273194 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.436628, 0.07362756, -4.6626234)
+
+[node name="ant111" parent="Ants" unique_id=616868100 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.147949, 0.07362756, -4.6626234)
+
+[node name="ant112" parent="Ants" unique_id=586670192 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7792017, 0.07362756, -5.314362)
+
+[node name="ant113" parent="Ants" unique_id=1859326109 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.436628, 0.07362756, -5.314362)
+
+[node name="ant114" parent="Ants" unique_id=569032035 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.147949, 0.07362756, -5.314362)
+
+[node name="ant115" parent="Ants" unique_id=319864498 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7792017, 0.07362756, -5.8085003)
+
+[node name="ant116" parent="Ants" unique_id=1786733727 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.436628, 0.07362756, -5.8085003)
+
+[node name="ant117" parent="Ants" unique_id=1778518393 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.147949, 0.07362756, -5.8085003)
+
+[node name="ant118" parent="Ants" unique_id=634921528 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7792017, 0.07362756, -6.34298)
+
+[node name="ant119" parent="Ants" unique_id=1340534533 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.436628, 0.07362756, -6.34298)
+
+[node name="ant120" parent="Ants" unique_id=439446761 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.147949, 0.07362756, -6.34298)
+
+[node name="ant121" parent="Ants" unique_id=310514094 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.012409449, 0.07362756, -6.738455)
+
+[node name="ant122" parent="Ants" unique_id=1907463814 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6698358, 0.07362756, -6.738455)
+
+[node name="ant123" parent="Ants" unique_id=889188993 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.3811567, 0.07362756, -6.738455)
+
+[node name="ant124" parent="Ants" unique_id=465250956 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.012409449, 0.07362756, -7.2356586)
+
+[node name="ant125" parent="Ants" unique_id=326960819 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6698358, 0.07362756, -7.2356586)
+
+[node name="ant126" parent="Ants" unique_id=598607135 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.3811567, 0.07362756, -7.2356586)
+
+[node name="ant127" parent="Ants" unique_id=1118892466 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.012409449, 0.07362756, -7.8873973)
+
+[node name="ant128" parent="Ants" unique_id=1318636528 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6698358, 0.07362756, -7.8873973)
+
+[node name="ant129" parent="Ants" unique_id=22758961 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.3811567, 0.07362756, -7.8873973)
+
+[node name="ant130" parent="Ants" unique_id=1609536313 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.012409449, 0.07362756, -8.381536)
+
+[node name="ant131" parent="Ants" unique_id=1002273012 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6698358, 0.07362756, -8.381536)
+
+[node name="ant132" parent="Ants" unique_id=1476129398 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.3811567, 0.07362756, -8.381536)
+
+[node name="ant133" parent="Ants" unique_id=1614494840 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.012409449, 0.07362756, -8.916016)
+
+[node name="ant134" parent="Ants" unique_id=1481172659 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0.6698358, 0.07362756, -8.916016)
+
+[node name="ant135" parent="Ants" unique_id=238656117 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.3811567, 0.07362756, -8.916016)
+
+[node name="ant136" parent="Ants" unique_id=2101552424 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7792017, 0.07362756, -6.738455)
+
+[node name="ant137" parent="Ants" unique_id=1192959590 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.436628, 0.07362756, -6.738455)
+
+[node name="ant138" parent="Ants" unique_id=495781047 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.147949, 0.07362756, -6.738455)
+
+[node name="ant139" parent="Ants" unique_id=977225895 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7792017, 0.07362756, -7.2356586)
+
+[node name="ant140" parent="Ants" unique_id=730255956 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.436628, 0.07362756, -7.2356586)
+
+[node name="ant141" parent="Ants" unique_id=1341104950 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.147949, 0.07362756, -7.2356586)
+
+[node name="ant142" parent="Ants" unique_id=1691388505 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7792017, 0.07362756, -7.8873973)
+
+[node name="ant143" parent="Ants" unique_id=1423189249 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.436628, 0.07362756, -7.8873973)
+
+[node name="ant144" parent="Ants" unique_id=1947076202 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.147949, 0.07362756, -7.8873973)
+
+[node name="ant145" parent="Ants" unique_id=1729740192 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7792017, 0.07362756, -8.381536)
+
+[node name="ant146" parent="Ants" unique_id=157385171 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.436628, 0.07362756, -8.381536)
+
+[node name="ant147" parent="Ants" unique_id=414507935 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.147949, 0.07362756, -8.381536)
+
+[node name="ant148" parent="Ants" unique_id=1676614426 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 1.7792017, 0.07362756, -8.916016)
+
+[node name="ant149" parent="Ants" unique_id=686039366 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 2.436628, 0.07362756, -8.916016)
+
+[node name="ant150" parent="Ants" unique_id=1469525409 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.147949, 0.07362756, -8.916016)
+
+[node name="ant151" parent="Ants" unique_id=1017940526 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.4751623, 0.07362756, -6.738455)
+
+[node name="ant152" parent="Ants" unique_id=566474000 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.1325884, 0.07362756, -6.738455)
+
+[node name="ant153" parent="Ants" unique_id=542453713 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.8439093, 0.07362756, -6.738455)
+
+[node name="ant154" parent="Ants" unique_id=2027480356 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.4751623, 0.07362756, -7.2356586)
+
+[node name="ant155" parent="Ants" unique_id=1004055262 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.1325884, 0.07362756, -7.2356586)
+
+[node name="ant156" parent="Ants" unique_id=1730959406 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.8439093, 0.07362756, -7.2356586)
+
+[node name="ant157" parent="Ants" unique_id=81030495 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.4751623, 0.07362756, -7.8873973)
+
+[node name="ant158" parent="Ants" unique_id=1917232141 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.1325884, 0.07362756, -7.8873973)
+
+[node name="ant159" parent="Ants" unique_id=1132414241 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.8439093, 0.07362756, -7.8873973)
+
+[node name="ant160" parent="Ants" unique_id=1637462295 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.4751623, 0.07362756, -8.381536)
+
+[node name="ant161" parent="Ants" unique_id=525741502 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.1325884, 0.07362756, -8.381536)
+
+[node name="ant162" parent="Ants" unique_id=1746832225 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.8439093, 0.07362756, -8.381536)
+
+[node name="ant163" parent="Ants" unique_id=1719280034 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 3.4751623, 0.07362756, -8.916016)
+
+[node name="ant164" parent="Ants" unique_id=620930859 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.1325884, 0.07362756, -8.916016)
+
+[node name="ant165" parent="Ants" unique_id=337816844 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 4.8439093, 0.07362756, -8.916016)
+
+[node name="ant166" parent="Ants" unique_id=1652988959 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.241955, 0.07362756, -6.738455)
+
+[node name="ant167" parent="Ants" unique_id=1318927036 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.8993807, 0.07362756, -6.738455)
+
+[node name="ant168" parent="Ants" unique_id=1931660816 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6107016, 0.07362756, -6.738455)
+
+[node name="ant169" parent="Ants" unique_id=84256583 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.241955, 0.07362756, -7.2356586)
+
+[node name="ant170" parent="Ants" unique_id=197357155 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.8993807, 0.07362756, -7.2356586)
+
+[node name="ant171" parent="Ants" unique_id=873997631 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6107016, 0.07362756, -7.2356586)
+
+[node name="ant172" parent="Ants" unique_id=604834943 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.241955, 0.07362756, -7.8873973)
+
+[node name="ant173" parent="Ants" unique_id=127807126 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.8993807, 0.07362756, -7.8873973)
+
+[node name="ant174" parent="Ants" unique_id=841219022 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6107016, 0.07362756, -7.8873973)
+
+[node name="ant175" parent="Ants" unique_id=1917277005 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.241955, 0.07362756, -8.381536)
+
+[node name="ant176" parent="Ants" unique_id=1277594703 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.8993807, 0.07362756, -8.381536)
+
+[node name="ant177" parent="Ants" unique_id=1052149506 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6107016, 0.07362756, -8.381536)
+
+[node name="ant178" parent="Ants" unique_id=1326094661 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.241955, 0.07362756, -8.916016)
+
+[node name="ant179" parent="Ants" unique_id=1168061088 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.8993807, 0.07362756, -8.916016)
+
+[node name="ant180" parent="Ants" unique_id=1748542061 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6107016, 0.07362756, -8.916016)
