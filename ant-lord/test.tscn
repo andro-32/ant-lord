@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dofkoae0d34tt"]
 
 [ext_resource type="PackedScene" uid="uid://dwtd83jolyksx" path="res://ant.tscn" id="1_8uh7m"]
+[ext_resource type="Script" uid="uid://cqhaxkodxpgij" path="res://camera_3d.gd" id="1_ppyta"]
 [ext_resource type="PackedScene" uid="uid://t2p8vajclgje" path="res://ant_controller.tscn" id="2_6uqi0"]
 [ext_resource type="Texture2D" uid="uid://dx2op5lcrr8rq" path="res://icon.svg" id="2_ppyta"]
 
@@ -37,11 +38,12 @@ shadow_enabled = true
 environment = SubResource("Environment_8uh7m")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=964522873]
-transform = Transform3D(0.002406318, 0.7140335, -0.7001073, -0.00020476768, 0.7001096, 0.7140352, 0.999997, -0.0015748364, 0.0018308975, -2.3496966, 4.071617, -1.4665319)
+transform = Transform3D(0.9999558, 0.006854782, -0.006434327, -0.00020476962, 0.70010954, 0.7140354, 0.009399291, -0.71400255, 0.70008004, -2.6910462, 4.071617, 2.3643334)
 fov = 49.999054
+script = ExtResource("1_ppyta")
 
 [node name="floor" type="MeshInstance3D" parent="." unique_id=618105839]
-transform = Transform3D(46.87677, 0, 0, 0, 1, 0, 0, 0, 40.15862, 0, 0, 0)
+transform = Transform3D(0.55340284, 0, 40.15582, 0, 1, 0, -46.873505, 0, 0.47409177, -1.1968775, 0, 0.03211373)
 mesh = SubResource("PlaneMesh_3j7fq")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="floor" unique_id=1255678755]
@@ -52,7 +54,7 @@ shape = SubResource("ConcavePolygonShape3D_8uh7m")
 [node name="AntController" parent="." unique_id=1339577537 instance=ExtResource("2_6uqi0")]
 
 [node name="Node3D" type="Node3D" parent="AntController" unique_id=1572158446]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02093196, 0.026684701, 1.1091647)
+transform = Transform3D(0.011805482, 0, 0.9999303, 0, 1, 0, -0.9999303, 0, 0.011805482, -0.08754292, 0.026684701, 0.024277508)
 
 [node name="Sprite3D" type="Sprite3D" parent="AntController/Node3D" unique_id=843673594]
 transform = Transform3D(0.24, 0, 0, 0, 0.24, 0, 0, 0, 0.24, 0, 0.27265877, 0)
@@ -60,7 +62,7 @@ billboard = 1
 texture = ExtResource("2_ppyta")
 
 [node name="Ants" type="Node3D" parent="." unique_id=30906952]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0027422607, 2.8437777)
+transform = Transform3D(0.011805482, 0, 0.9999303, 0, 1, 0, -0.9999303, 0, 0.011805482, 1.646702, -0.0027422905, 0.06568593)
 
 [node name="ant" parent="Ants" unique_id=1208144309 instance=ExtResource("1_8uh7m")]
 transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 0.07362756, -1.4164975)
