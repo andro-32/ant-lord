@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://cqhaxkodxpgij" path="res://camera_3d.gd" id="1_ppyta"]
 [ext_resource type="PackedScene" uid="uid://t2p8vajclgje" path="res://ant_controller.tscn" id="2_6uqi0"]
 [ext_resource type="Texture2D" uid="uid://dx2op5lcrr8rq" path="res://icon.svg" id="2_ppyta"]
+[ext_resource type="PackedScene" uid="uid://cock8x6xgd1wq" path="res://rock.tscn" id="5_ykrsh"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mf4mk"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -19,11 +20,11 @@ sky = SubResource("Sky_37kl0")
 ambient_light_color = Color(0.83033526, 0.83033514, 0.83033514, 1)
 glow_enabled = true
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sesvd"]
-albedo_color = Color(0.42041376, 0.23053882, 0.056366265, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lg2eo"]
+albedo_color = Color(0.37932363, 0.18263826, 0.08127802, 1)
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_3j7fq"]
-material = SubResource("StandardMaterial3D_sesvd")
+material = SubResource("StandardMaterial3D_lg2eo")
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_8uh7m"]
 data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
@@ -603,3 +604,6 @@ transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 5.8993807, 0.0736
 
 [node name="ant180" parent="Ants" unique_id=1748542061 instance=ExtResource("1_8uh7m")]
 transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 6.6107016, 0.07362756, -8.916016)
+
+[node name="Rock" parent="." unique_id=651915407 instance=ExtResource("5_ykrsh")]
+transform = Transform3D(0.011805455, 0, 0.9999303, 0, 1, 0, -0.9999303, 0, 0.011805455, 1.2140489, 0.026684701, -4.968085)
