@@ -39,7 +39,7 @@ shadow_enabled = true
 environment = SubResource("Environment_8uh7m")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=964522873]
-transform = Transform3D(0.9999558, 0.006854782, -0.006434327, -0.00020476962, 0.70010954, 0.7140354, 0.009399291, -0.71400255, 0.70008004, -2.6910462, 4.071617, 2.3643334)
+transform = Transform3D(0.9999559, 0.0068547823, -0.006434327, 0.0024222734, 0.47344083, 0.8808223, 0.0090841185, -0.88079906, 0.47340325, -2.6910462, 6.093802, 2.3643334)
 fov = 49.999054
 script = ExtResource("1_ppyta")
 
