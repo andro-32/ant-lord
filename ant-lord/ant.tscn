@@ -148,3 +148,11 @@ surface_material_override/4 = ExtResource("2_5tacl")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1795720273]
 transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, -0.25180036, -0.16293691)
 shape = SubResource("CapsuleShape3D_sesvd")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=532798104]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1773665999]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, -0.25180036, -0.16293691)
+shape = SubResource("CapsuleShape3D_sesvd")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_body_entered"]
